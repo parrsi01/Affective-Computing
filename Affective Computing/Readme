@@ -1,1 +1,31 @@
+# Research Papers Directory
 
+This directory contains 12 academic research papers on affective computing, emotion recognition, and workplace stress detection.
+
+## Papers Organized by Category
+
+### Workplace Emotion and Stress (5 papers)
+- bosses without a heart.pdf
+- emotion ai at work.pdf
+- automated emotion recognition in the workplace.pdf
+- AIHR_Chapter13.pdf
+- 10-1108_SHR-04-2023-0024.pdf
+
+### Stress Detection and Prediction (3 papers)
+- Toward_Robust_Stress_Prediction_in_the_Age_of_Wearables_Modeling_Perceived_Stress_in_a_Longitudinal_Study_With_Information_Workers.pdf
+- A_Review_of_Tools_and_Methods_for_Detection_Analysis_and_Prediction_of_Allostatic_Load_due_to_Workplace_Stress.pdf
+- A_Survey_of_Affective_Computing_for_Stress_Detection_Evaluating_technologies_in_stress_detection_for_better_health.pdf
+
+### Technical Approaches and Methods (4 papers)
+- Working with Affective Computing.pdf
+- A_Novel_Deep_Learning_based_Improved_Cluster_based_Region_Classifier_Algorithm_to_Recognize_and_Categorize_Emotions_using_EEG_Signals.pdf
+- Effective Prediction System for Affective Computing on Emotional Psychology with Artificial Neural Network.pdf
+- A_Survey_on_Affective_Computing_for_Psychological_Emotion_Recognition.pdf
+
+## Quick Stats
+- Total Papers: 12
+- Total Size: ~12 MB
+- Primary Focus: Affective Computing and Workplace Stress
+- Technologies: AI, ML, Deep Learning, EEG, Wearables
+
+For detailed descriptions of each paper, see the main README.md in the repository root.
